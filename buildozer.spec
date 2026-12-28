@@ -1,20 +1,24 @@
 [app]
-title = Mera Kivy Game
-package.name = merakivygame
-package.domain = org.test
+title = Car Race
+package.name = carrace
+package.domain = org.carrace
+
 source.dir = .
 source.include_exts = py,png,jpg,kv,atlas
-version = 0.1
-requirements = python3,kivy
-fullscreen = 1
+version = 1.0
+
+requirements = python3,kivy==2.3.0
+
 orientation = portrait
-android.archs = arm64-v8a
-android.allow_backup = True
-android.api = 34
+fullscreen = 0
+
+android.permissions =
+android.api = 33
 android.minapi = 21
 android.ndk = 25b
-android.build_tools_version = 34.0.0
-android.accept_sdk_license=True
+android.archs = arm64-v8a, armeabi-v7a
+android.accept_sdk_license = True
+android.allow_backup = True
 
 [buildozer]
 log_level = 2
